@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c3e8j48yvqm8m"
-path="res://.godot/imported/004-Layer-2.png-62f2c6fb2d771b6916012929ce971ddb.ctex"
+uid="uid://x3e8fl0jkri2"
+path="res://.godot/imported/rightarm.svg-f7d844d33ca7f543802c769efc50ad67.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/004-Layer-2.png"
-dest_files=["res://.godot/imported/004-Layer-2.png-62f2c6fb2d771b6916012929ce971ddb.ctex"]
+source_file="res://assets/rightarm.svg"
+dest_files=["res://.godot/imported/rightarm.svg-f7d844d33ca7f543802c769efc50ad67.ctex"]
 
 [params]
 
@@ -38,3 +38,6 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
+svg/scale=1.0
+editor/scale_with_editor_scale=false
+editor/convert_colors_with_editor_theme=false

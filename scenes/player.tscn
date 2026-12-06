@@ -1,3 +1,56 @@
 [gd_scene format=3 uid="uid://csl6n3sicob65"]
 
+[ext_resource type="Texture2D" uid="uid://b72sdjc0d7xat" path="res://assets/player_head.svg" id="1_3vyb7"]
+[ext_resource type="Texture2D" uid="uid://mpk6yq17i0cy" path="res://assets/body.svg" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://bksk5o3ro48e5" path="res://assets/leftleg.svg" id="1_tuyoq"]
+[ext_resource type="Texture2D" uid="uid://m65drqbocf87" path="res://assets/rightleg.svg" id="2_fjrip"]
+[ext_resource type="Texture2D" uid="uid://buglcyhsqthim" path="res://assets/leftarm.svg" id="4_smehm"]
+[ext_resource type="Texture2D" uid="uid://x3e8fl0jkri2" path="res://assets/rightarm.svg" id="5_ur7pv"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2els"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(0, 0, 75, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhqgy"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(75, 0, 75, 57)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xduwj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g2els")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qhqgy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="Player" type="CharacterBody2D" unique_id=1007360883]
+
+[node name="leftleg" type="Sprite2D" parent="." unique_id=919984879]
+position = Vector2(-3, 57)
+texture = ExtResource("1_tuyoq")
+
+[node name="rightleg" type="Sprite2D" parent="." unique_id=992955101]
+position = Vector2(13, 57)
+texture = ExtResource("2_fjrip")
+
+[node name="body" type="Sprite2D" parent="." unique_id=896982715]
+position = Vector2(4, 39)
+texture = ExtResource("1_g2els")
+
+[node name="leftarm" type="Sprite2D" parent="." unique_id=1107536379]
+position = Vector2(-13, 41)
+texture = ExtResource("4_smehm")
+
+[node name="rightarm" type="Sprite2D" parent="." unique_id=1778100565]
+position = Vector2(19, 40)
+texture = ExtResource("5_ur7pv")
+
+[node name="head" type="AnimatedSprite2D" parent="." unique_id=515092316]
+sprite_frames = SubResource("SpriteFrames_xduwj")
+autoplay = "default"

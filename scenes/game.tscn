@@ -8,11 +8,11 @@
 
 [node name="Game" type="Node2D" unique_id=165625573]
 
-[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1737046818]
+[node name="Far background" type="Parallax2D" parent="." unique_id=1737046818]
 scroll_scale = Vector2(0.5, 0.5)
 repeat_size = Vector2(2048, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=245661242]
+[node name="Sprite2D" type="Sprite2D" parent="Far background" unique_id=245661242]
 texture_repeat = 2
 position = Vector2(577, 324)
 scale = Vector2(1.125, 1.265625)
@@ -20,11 +20,11 @@ texture = ExtResource("1_lnu2h")
 region_enabled = true
 region_rect = Rect2(0, 0, 2048, 512)
 
-[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=1896290578]
+[node name="Close background" type="Parallax2D" parent="." unique_id=1896290578]
 scroll_scale = Vector2(0.75, 0.75)
 repeat_size = Vector2(2048, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2" unique_id=192569753]
+[node name="Sprite2D" type="Sprite2D" parent="Close background" unique_id=192569753]
 texture_repeat = 2
 position = Vector2(577, 324)
 scale = Vector2(1.125, 1.265625)

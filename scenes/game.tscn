@@ -1,3 +1,50 @@
 [gd_scene format=3 uid="uid://digh461egy4yx"]
 
+[ext_resource type="Texture2D" uid="uid://ctdjobws6vm3k" path="res://assets/background1.png" id="1_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://csl6n3sicob65" path="res://scenes/player.tscn" id="1_yqjtg"]
+[ext_resource type="Texture2D" uid="uid://cm42geysw523s" path="res://assets/background2.png" id="2_lnu2h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yqjtg"]
+
 [node name="Game" type="Node2D" unique_id=165625573]
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1737046818]
+scroll_scale = Vector2(0.5, 0.5)
+repeat_size = Vector2(2048, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=245661242]
+texture_repeat = 2
+position = Vector2(577, 324)
+scale = Vector2(1.125, 1.265625)
+texture = ExtResource("1_lnu2h")
+region_enabled = true
+region_rect = Rect2(0, 0, 2048, 512)
+
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=1896290578]
+scroll_scale = Vector2(0.75, 0.75)
+repeat_size = Vector2(2048, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2" unique_id=192569753]
+texture_repeat = 2
+position = Vector2(577, 324)
+scale = Vector2(1.125, 1.265625)
+texture = ExtResource("2_lnu2h")
+region_enabled = true
+region_rect = Rect2(0, 0, 2048, 512)
+
+[node name="Ground" type="StaticBody2D" parent="." unique_id=2062405652]
+position = Vector2(-3, 498)
+scale = Vector2(1.1249999, 1)
+
+[node name="ColorRect" type="ColorRect" parent="Ground" unique_id=281915775]
+offset_left = 2.666667
+offset_right = 1026.6667
+offset_bottom = 149.99997
+color = Color(0.7882353, 0.4117647, 0.14509805, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=1619348648]
+position = Vector2(11.555557, 510)
+shape = SubResource("RectangleShape2D_yqjtg")
+
+[node name="Player" parent="." unique_id=1007360883 instance=ExtResource("1_yqjtg")]
+position = Vector2(213, 365)

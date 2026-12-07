@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://ctdjobws6vm3k" path="res://assets/background1.png" id="1_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://csl6n3sicob65" path="res://scenes/player.tscn" id="1_yqjtg"]
 [ext_resource type="Texture2D" uid="uid://cm42geysw523s" path="res://assets/background2.png" id="2_lnu2h"]
+[ext_resource type="PackedScene" uid="uid://cfralgu7wtvhd" path="res://scenes/hotbar.tscn" id="4_lbhrr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yqjtg"]
 
@@ -48,3 +49,12 @@ shape = SubResource("RectangleShape2D_yqjtg")
 
 [node name="Player" parent="." unique_id=1007360883 instance=ExtResource("1_yqjtg")]
 position = Vector2(112, 418)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1821134275]
+
+[node name="Hotbar" parent="CanvasLayer" unique_id=1872171020 instance=ExtResource("4_lbhrr")]
+offset_left = 436.0
+offset_top = 516.0
+offset_right = 742.0
+offset_bottom = 667.0
+scale = Vector2(0.8, 0.8)

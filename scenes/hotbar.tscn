@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://cfralgu7wtvhd"]
+
+[ext_resource type="Script" uid="uid://c6lrwwx6fe2om" path="res://scripts/hotbar.gd" id="1_4qkdb"]
+[ext_resource type="Texture2D" uid="uid://cynvooy530mut" path="res://assets/hotbar slots.svg" id="1_yj1xu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xduwj"]
+atlas = ExtResource("1_yj1xu")
+region = Rect2(0, 0, 151, 0)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ie4g4"]
+atlas = ExtResource("1_yj1xu")
+region = Rect2(151, 0, 151, 0)
+
+[node name="Hotbar" type="HBoxContainer" unique_id=1872171020]
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_4qkdb")
+
+[node name="slot1" type="TextureRect" parent="." unique_id=1561309407]
+layout_mode = 2
+texture = SubResource("AtlasTexture_xduwj")
+
+[node name="MarginContainer" type="MarginContainer" parent="slot1" unique_id=1084321186]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 23.0
+offset_right = 130.0
+offset_bottom = 126.0
+
+[node name="slot2" type="TextureRect" parent="." unique_id=563457383]
+layout_mode = 2
+texture = SubResource("AtlasTexture_ie4g4")
+
+[node name="MarginContainer" type="MarginContainer" parent="slot2" unique_id=1902636403]
+layout_mode = 0
+offset_left = 27.0
+offset_top = 24.0
+offset_right = 125.0
+offset_bottom = 124.0

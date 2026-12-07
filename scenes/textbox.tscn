@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dssk2nq6my8r"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xduwj"]
+bg_color = Color(0.15686275, 0.07058824, 0.003921569, 0.7019608)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0, 0, 0, 1)
+
+[node name="textbox" type="Node2D" unique_id=964474791]
+
+[node name="Panel" type="Panel" parent="." unique_id=146630897]
+offset_left = -512.0
+offset_top = -96.0
+offset_right = 512.0
+offset_bottom = 96.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_xduwj")

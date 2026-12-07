@@ -30,6 +30,9 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xduwj"]
+size = Vector2(29, 91)
+
 [node name="Player" type="CharacterBody2D" unique_id=1007360883]
 script = ExtResource("1_fjrip")
 
@@ -56,3 +59,7 @@ texture = ExtResource("5_ur7pv")
 [node name="head" type="AnimatedSprite2D" parent="." unique_id=515092316]
 sprite_frames = SubResource("SpriteFrames_xduwj")
 autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=675737107]
+position = Vector2(5.5, 21.5)
+shape = SubResource("RectangleShape2D_xduwj")

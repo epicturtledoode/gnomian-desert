@@ -47,4 +47,4 @@ position = Vector2(11.555557, 510)
 shape = SubResource("RectangleShape2D_yqjtg")
 
 [node name="Player" parent="." unique_id=1007360883 instance=ExtResource("1_yqjtg")]
-position = Vector2(213, 365)
+position = Vector2(112, 418)

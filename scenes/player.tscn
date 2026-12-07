@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://csl6n3sicob65"]
 
 [ext_resource type="Texture2D" uid="uid://b72sdjc0d7xat" path="res://assets/player_head.svg" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://bh1k4ue5vu31r" path="res://scripts/player.gd" id="1_fjrip"]
 [ext_resource type="Texture2D" uid="uid://mpk6yq17i0cy" path="res://assets/body.svg" id="1_g2els"]
 [ext_resource type="Texture2D" uid="uid://bksk5o3ro48e5" path="res://assets/leftleg.svg" id="1_tuyoq"]
 [ext_resource type="Texture2D" uid="uid://m65drqbocf87" path="res://assets/rightleg.svg" id="2_fjrip"]
@@ -30,6 +31,7 @@ animations = [{
 }]
 
 [node name="Player" type="CharacterBody2D" unique_id=1007360883]
+script = ExtResource("1_fjrip")
 
 [node name="leftleg" type="Sprite2D" parent="." unique_id=919984879]
 position = Vector2(-3, 57)

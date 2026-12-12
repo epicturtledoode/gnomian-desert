@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://dssk2nq6my8r" path="res://scenes/textbox.tscn" id="5_iywne"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yqjtg"]
+size = Vector2(1027.7781, 148.00003)
 
 [node name="Game" type="Node2D" unique_id=165625573]
 
@@ -45,7 +46,8 @@ offset_bottom = 149.99997
 color = Color(0.7882353, 0.4117647, 0.14509805, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=1619348648]
-position = Vector2(11.555557, 510)
+position = Vector2(515.44446, 74.99997)
+scale = Vector2(0.9999999, 0.99999976)
 shape = SubResource("RectangleShape2D_yqjtg")
 
 [node name="Player" parent="." unique_id=1007360883 instance=ExtResource("1_yqjtg")]
@@ -61,3 +63,4 @@ offset_bottom = 667.0
 scale = Vector2(0.8, 0.8)
 
 [node name="textbox" parent="." unique_id=1116628680 instance=ExtResource("5_iywne")]
+visible = false

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dssk2nq6my8r"]
 
 [ext_resource type="Texture2D" uid="uid://bl3s7sqb86jq1" path="res://icon.svg" id="1_3xmdk"]
+[ext_resource type="Script" uid="uid://ccs1v74mqy4fg" path="res://scripts/textbox.gd" id="1_g5d5p"]
 [ext_resource type="FontFile" uid="uid://c6veh3o16ytfy" path="res://assets/Aref_Ruqaa/ArefRuqaa-Regular.ttf" id="2_g5d5p"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xduwj"]
@@ -12,53 +13,54 @@ border_width_bottom = 6
 border_color = Color(0, 0, 0, 1)
 
 [node name="textbox" type="CanvasLayer" unique_id=1116628680]
+script = ExtResource("1_g5d5p")
 
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=108729250]
+[node name="textboxContainer" type="MarginContainer" parent="." unique_id=108729250]
 offset_left = 15.0
 offset_top = 387.0
 offset_right = 1140.0
 offset_bottom = 637.0
 
-[node name="Panel" type="Panel" parent="MarginContainer" unique_id=146630897]
+[node name="Panel" type="Panel" parent="textboxContainer" unique_id=146630897]
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_xduwj")
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel" unique_id=30867327]
+[node name="MarginContainer" type="MarginContainer" parent="textboxContainer/Panel" unique_id=30867327]
 layout_mode = 0
 offset_left = 19.0
 offset_top = 17.0
 offset_right = 1083.0
-offset_bottom = 194.0
+offset_bottom = 234.0
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/Panel/MarginContainer" unique_id=297521077]
+[node name="HBoxContainer" type="HBoxContainer" parent="textboxContainer/Panel/MarginContainer" unique_id=297521077]
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/Panel/MarginContainer/HBoxContainer" unique_id=428158247]
+[node name="VBoxContainer" type="VBoxContainer" parent="textboxContainer/Panel/MarginContainer/HBoxContainer" unique_id=428158247]
 custom_minimum_size = Vector2(160, 0)
 layout_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="MarginContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" unique_id=867629470]
+[node name="speakerImage" type="TextureRect" parent="textboxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" unique_id=867629470]
 layout_mode = 2
 size_flags_vertical = 3
 texture = ExtResource("1_3xmdk")
 expand_mode = 4
 
-[node name="Label" type="Label" parent="MarginContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" unique_id=403790495]
+[node name="speaker" type="Label" parent="textboxContainer/Panel/MarginContainer/HBoxContainer/VBoxContainer" unique_id=403790495]
 custom_maximum_size = Vector2(196, -1)
 layout_mode = 2
 size_flags_vertical = 1
-theme_override_font_sizes/font_size = 32
+theme_override_fonts/font = ExtResource("2_g5d5p")
+theme_override_font_sizes/font_size = 36
 text = "Speaker"
 horizontal_alignment = 1
-autowrap_mode = 3
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Panel/MarginContainer/HBoxContainer" unique_id=910703261]
+[node name="MarginContainer" type="MarginContainer" parent="textboxContainer/Panel/MarginContainer/HBoxContainer" unique_id=910703261]
 layout_mode = 2
 size_flags_horizontal = 3
 offset_transform_enabled = true
-offset_transform_position = Vector2(10, 0)
+offset_transform_position = Vector2(20, 0)
 
-[node name="text" type="Label" parent="MarginContainer/Panel/MarginContainer/HBoxContainer/MarginContainer" unique_id=1045506038]
+[node name="text" type="Label" parent="textboxContainer/Panel/MarginContainer/HBoxContainer/MarginContainer" unique_id=1045506038]
 custom_maximum_size = Vector2(900, -1)
 layout_mode = 2
 size_flags_horizontal = 3

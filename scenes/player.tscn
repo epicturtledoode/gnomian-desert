@@ -235,7 +235,7 @@ centered = false
 offset = Vector2(-28, 2)
 
 [node name="leftarm" type="Sprite2D" parent="." unique_id=1107536379]
-position = Vector2(-28, 20)
+position = Vector2(-1.0000019, 11.000001)
 rotation = 0.20943952
 texture = ExtResource("4_smehm")
 centered = false

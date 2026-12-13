@@ -6,9 +6,6 @@
 [ext_resource type="PackedScene" uid="uid://cfralgu7wtvhd" path="res://scenes/hotbar.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://dssk2nq6my8r" path="res://scenes/textbox.tscn" id="5_iywne"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_yqjtg"]
-size = Vector2(1027.7781, 148.00003)
-
 [node name="Game" type="Node2D" unique_id=165625573]
 
 [node name="Far background" type="Parallax2D" parent="." unique_id=1737046818]
@@ -35,25 +32,13 @@ texture = ExtResource("2_lnu2h")
 region_enabled = true
 region_rect = Rect2(0, 0, 2048, 512)
 
-[node name="Ground" type="StaticBody2D" parent="." unique_id=2062405652]
-position = Vector2(-3, 498)
-scale = Vector2(1.1249999, 1)
-
-[node name="ColorRect" type="ColorRect" parent="Ground" unique_id=281915775]
-offset_left = 2.666667
-offset_right = 1026.6667
-offset_bottom = 149.99997
-color = Color(0.7882353, 0.4117647, 0.14509805, 1)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=1619348648]
-position = Vector2(515.44446, 74.99997)
-scale = Vector2(0.9999999, 0.99999976)
-shape = SubResource("RectangleShape2D_yqjtg")
-
-[node name="Player" parent="." unique_id=1007360883 instance=ExtResource("1_yqjtg")]
-position = Vector2(112, 418)
-
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1821134275]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=281915775]
+offset_top = 498.0
+offset_right = 1153.0
+offset_bottom = 768.0
+color = Color(0.7882353, 0.4117647, 0.14509805, 1)
 
 [node name="Hotbar" parent="CanvasLayer" unique_id=1872171020 instance=ExtResource("4_lbhrr")]
 offset_left = 436.0
@@ -61,6 +46,11 @@ offset_top = 516.0
 offset_right = 742.0
 offset_bottom = 667.0
 scale = Vector2(0.8, 0.8)
+
+[node name="Player" parent="." unique_id=1007360883 instance=ExtResource("1_yqjtg")]
+position = Vector2(573, 422)
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=322449895]
 
 [node name="textbox" parent="." unique_id=1116628680 instance=ExtResource("5_iywne")]
 visible = false

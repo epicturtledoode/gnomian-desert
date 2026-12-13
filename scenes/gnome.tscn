@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b2d65j8hb8pc6"]
 
-[ext_resource type="Script" uid="uid://bxvi0h5y0pnj2" path="res://scripts/gnome.gd" id="1_2fhd7"]
+[ext_resource type="Script" uid="uid://dqu1aqiykpraq" path="res://scripts/gnome.gd" id="1_2fhd7"]
 [ext_resource type="Texture2D" uid="uid://74kn0uay7qea" path="res://assets/gnomespritesheet.png" id="1_vhpng"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cncj5"]
@@ -152,12 +152,12 @@ animations = [{
 radius = 17.0
 height = 60.0
 
-[node name="Gnome" type="CharacterBody2D" unique_id=1779684889]
+[node name="Gnome" type="AnimatableBody2D" unique_id=2069503598]
 script = ExtResource("1_2fhd7")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1012721742]
 sprite_frames = SubResource("SpriteFrames_xduwj")
-animation = &"idle"
+animation = &"die"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=366047852]
 shape = SubResource("CapsuleShape2D_xduwj")

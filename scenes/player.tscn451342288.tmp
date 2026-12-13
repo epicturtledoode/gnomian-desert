@@ -1,0 +1,250 @@
+[gd_scene format=3 uid="uid://csl6n3sicob65"]
+
+[ext_resource type="Texture2D" uid="uid://b72sdjc0d7xat" path="res://assets/player_head.svg" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://bh1k4ue5vu31r" path="res://scripts/player.gd" id="1_fjrip"]
+[ext_resource type="Texture2D" uid="uid://mpk6yq17i0cy" path="res://assets/body.svg" id="1_g2els"]
+[ext_resource type="Texture2D" uid="uid://bksk5o3ro48e5" path="res://assets/leftleg.svg" id="1_tuyoq"]
+[ext_resource type="Texture2D" uid="uid://m65drqbocf87" path="res://assets/rightleg.svg" id="2_fjrip"]
+[ext_resource type="Texture2D" uid="uid://buglcyhsqthim" path="res://assets/leftarm.svg" id="4_smehm"]
+[ext_resource type="Texture2D" uid="uid://x3e8fl0jkri2" path="res://assets/rightarm.svg" id="5_ur7pv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xduwj"]
+size = Vector2(48, 88)
+
+[sub_resource type="Animation" id="Animation_fjrip"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("fliptool/leftarm:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.20943952]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("fliptool/leftarm:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-27, 14)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("fliptool/rightarm:rotation")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-1.7802359]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("fliptool/rightarm:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-28, 2)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("fliptool/rightleg:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.15707964]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("fliptool/rightleg:offset")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 2)]
+}
+
+[sub_resource type="Animation" id="Animation_ur7pv"]
+resource_name = "explode"
+
+[sub_resource type="Animation" id="Animation_smehm"]
+resource_name = "run"
+length = 0.8
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("fliptool/leftarm:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.001, 0.6),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.55850536, -1.4660766]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("fliptool/leftarm:offset")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.001, 0.53333336),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, -8), Vector2(-27, 14)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("fliptool/rightarm:rotation")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-1.7802359, 0.61086524]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("fliptool/rightarm:offset")
+tracks/3/interp = 2
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-24, 2), Vector2(0, -12)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("fliptool/rightleg:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-0.15707964, 0.31415927]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("fliptool/rightleg:offset")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 0.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 2), Vector2(2, -4)]
+}
+
+[sub_resource type="Animation" id="Animation_y4r1p"]
+resource_name = "shoot"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ur7pv"]
+_data = {
+&"RESET": SubResource("Animation_fjrip"),
+&"explode": SubResource("Animation_ur7pv"),
+&"run": SubResource("Animation_smehm"),
+&"shoot": SubResource("Animation_y4r1p")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2els"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(0, 0, 75, 57)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qhqgy"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(75, 0, 75, 57)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_xduwj"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g2els")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qhqgy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Player" type="CharacterBody2D" unique_id=1007360883]
+script = ExtResource("1_fjrip")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=675737107]
+position = Vector2(2, 20)
+shape = SubResource("RectangleShape2D_xduwj")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=77263151]
+libraries/ = SubResource("AnimationLibrary_ur7pv")
+
+[node name="fliptool" type="Node2D" parent="." unique_id=813340243]
+
+[node name="leftleg" type="Sprite2D" parent="fliptool" unique_id=919984879]
+position = Vector2(-18, 38.000004)
+texture = ExtResource("1_tuyoq")
+centered = false
+
+[node name="rightleg" type="Sprite2D" parent="fliptool" unique_id=992955101]
+position = Vector2(-2, 37)
+rotation = -0.15707964
+texture = ExtResource("2_fjrip")
+centered = false
+offset = Vector2(0, 2)
+
+[node name="body" type="Sprite2D" parent="fliptool" unique_id=896982715]
+position = Vector2(-11, 19)
+texture = ExtResource("1_g2els")
+centered = false
+
+[node name="rightarm" type="Sprite2D" parent="fliptool" unique_id=1778100565]
+z_index = -1
+position = Vector2(6, 22)
+rotation = -1.7802359
+texture = ExtResource("5_ur7pv")
+centered = false
+offset = Vector2(-28, 2)
+
+[node name="leftarm" type="Sprite2D" parent="fliptool" unique_id=1107536379]
+position = Vector2(-1.0000019, 11.000001)
+rotation = 0.20943952
+texture = ExtResource("4_smehm")
+centered = false
+offset = Vector2(-27, 14)
+
+[node name="head" type="AnimatedSprite2D" parent="fliptool" unique_id=515092316]
+position = Vector2(-36, -32)
+sprite_frames = SubResource("SpriteFrames_xduwj")
+autoplay = "default"
+centered = false

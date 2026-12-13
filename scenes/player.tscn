@@ -16,7 +16,7 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("leftarm:rotation")
+tracks/0/path = NodePath("fliptool/leftarm:rotation")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -28,7 +28,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("leftarm:offset")
+tracks/1/path = NodePath("fliptool/leftarm:offset")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -40,7 +40,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("rightarm:rotation")
+tracks/2/path = NodePath("fliptool/rightarm:rotation")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -52,7 +52,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("rightarm:offset")
+tracks/3/path = NodePath("fliptool/rightarm:offset")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -64,7 +64,7 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("rightleg:rotation")
+tracks/4/path = NodePath("fliptool/rightleg:rotation")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -76,7 +76,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("rightleg:offset")
+tracks/5/path = NodePath("fliptool/rightleg:offset")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -96,7 +96,7 @@ loop_mode = 2
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("leftarm:rotation")
+tracks/0/path = NodePath("fliptool/leftarm:rotation")
 tracks/0/interp = 2
 tracks/0/loop_wrap = true
 tracks/0/keys = {
@@ -108,7 +108,7 @@ tracks/0/keys = {
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("leftarm:offset")
+tracks/1/path = NodePath("fliptool/leftarm:offset")
 tracks/1/interp = 2
 tracks/1/loop_wrap = true
 tracks/1/keys = {
@@ -120,7 +120,7 @@ tracks/1/keys = {
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("rightarm:rotation")
+tracks/2/path = NodePath("fliptool/rightarm:rotation")
 tracks/2/interp = 2
 tracks/2/loop_wrap = true
 tracks/2/keys = {
@@ -132,7 +132,7 @@ tracks/2/keys = {
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("rightarm:offset")
+tracks/3/path = NodePath("fliptool/rightarm:offset")
 tracks/3/interp = 2
 tracks/3/loop_wrap = true
 tracks/3/keys = {
@@ -144,7 +144,7 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("rightleg:rotation")
+tracks/4/path = NodePath("fliptool/rightleg:rotation")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -156,7 +156,7 @@ tracks/4/keys = {
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("rightleg:offset")
+tracks/5/path = NodePath("fliptool/rightleg:offset")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
@@ -209,24 +209,26 @@ shape = SubResource("RectangleShape2D_xduwj")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=77263151]
 libraries/ = SubResource("AnimationLibrary_ur7pv")
 
-[node name="leftleg" type="Sprite2D" parent="." unique_id=919984879]
-position = Vector2(-18, 38)
+[node name="fliptool" type="Node2D" parent="." unique_id=813340243]
+
+[node name="leftleg" type="Sprite2D" parent="fliptool" unique_id=919984879]
+position = Vector2(-18, 38.000004)
 texture = ExtResource("1_tuyoq")
 centered = false
 
-[node name="rightleg" type="Sprite2D" parent="." unique_id=992955101]
+[node name="rightleg" type="Sprite2D" parent="fliptool" unique_id=992955101]
 position = Vector2(-2, 37)
 rotation = -0.15707964
 texture = ExtResource("2_fjrip")
 centered = false
 offset = Vector2(0, 2)
 
-[node name="body" type="Sprite2D" parent="." unique_id=896982715]
+[node name="body" type="Sprite2D" parent="fliptool" unique_id=896982715]
 position = Vector2(-11, 19)
 texture = ExtResource("1_g2els")
 centered = false
 
-[node name="rightarm" type="Sprite2D" parent="." unique_id=1778100565]
+[node name="rightarm" type="Sprite2D" parent="fliptool" unique_id=1778100565]
 z_index = -1
 position = Vector2(6, 22)
 rotation = -1.7802359
@@ -234,14 +236,14 @@ texture = ExtResource("5_ur7pv")
 centered = false
 offset = Vector2(-28, 2)
 
-[node name="leftarm" type="Sprite2D" parent="." unique_id=1107536379]
+[node name="leftarm" type="Sprite2D" parent="fliptool" unique_id=1107536379]
 position = Vector2(-1.0000019, 11.000001)
 rotation = 0.20943952
 texture = ExtResource("4_smehm")
 centered = false
 offset = Vector2(-27, 14)
 
-[node name="head" type="AnimatedSprite2D" parent="." unique_id=515092316]
+[node name="head" type="AnimatedSprite2D" parent="fliptool" unique_id=515092316]
 position = Vector2(-36, -32)
 sprite_frames = SubResource("SpriteFrames_xduwj")
 autoplay = "default"

@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cm42geysw523s" path="res://assets/background2.png" id="2_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://cfralgu7wtvhd" path="res://scenes/hotbar.tscn" id="4_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://dssk2nq6my8r" path="res://scenes/textbox.tscn" id="5_iywne"]
+[ext_resource type="Texture2D" uid="uid://bl3s7sqb86jq1" path="res://icon.svg" id="6_p57ef"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xduwj"]
 size = Vector2(4354, 272)
@@ -51,6 +52,7 @@ offset_top = 516.0
 offset_right = 742.0
 offset_bottom = 667.0
 scale = Vector2(0.8, 0.8)
+gunIcon = ExtResource("6_p57ef")
 
 [node name="Floor" type="StaticBody2D" parent="." unique_id=1072456042]
 

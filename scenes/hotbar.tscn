@@ -11,27 +11,35 @@ region = Rect2(0, 0, 151, 0)
 atlas = ExtResource("1_yj1xu")
 region = Rect2(151, 0, 151, 0)
 
-[node name="Hotbar" type="HBoxContainer" unique_id=1872171020]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="Hotbar" type="Control" unique_id=1957732822]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 310.0
+offset_bottom = 151.0
 script = ExtResource("1_4qkdb")
 
-[node name="slot1" type="TextureRect" parent="." unique_id=1561309407]
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1989128307]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="slot1" type="TextureRect" parent="HBoxContainer" unique_id=1561309407]
 layout_mode = 2
 texture = SubResource("AtlasTexture_xduwj")
 
-[node name="MarginContainer" type="MarginContainer" parent="slot1" unique_id=1084321186]
+[node name="item icon" type="TextureRect" parent="HBoxContainer/slot1" unique_id=1154703547]
 layout_mode = 0
 offset_left = 21.0
 offset_top = 23.0
 offset_right = 130.0
 offset_bottom = 126.0
+expand_mode = 1
 
-[node name="slot2" type="TextureRect" parent="." unique_id=563457383]
+[node name="slot2" type="TextureRect" parent="HBoxContainer" unique_id=563457383]
 layout_mode = 2
 texture = SubResource("AtlasTexture_ie4g4")
 
-[node name="MarginContainer" type="MarginContainer" parent="slot2" unique_id=1902636403]
+[node name="item icon" type="TextureRect" parent="HBoxContainer/slot2" unique_id=256538833]
 layout_mode = 0
 offset_left = 27.0
 offset_top = 24.0

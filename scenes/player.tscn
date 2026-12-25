@@ -12,7 +12,7 @@
 size = Vector2(48, 88)
 
 [sub_resource type="Animation" id="Animation_fjrip"]
-length = 0.001
+length = 0.46666667
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -68,10 +68,10 @@ tracks/4/path = NodePath("fliptool/rightleg:rotation")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
+"times": PackedFloat32Array(0.001, 0.43333334),
+"transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [-0.15707964]
+"values": [0.0, -0.15707964]
 }
 tracks/5/type = "value"
 tracks/5/imported = false
@@ -88,6 +88,9 @@ tracks/5/keys = {
 
 [sub_resource type="Animation" id="Animation_ur7pv"]
 resource_name = "explode"
+
+[sub_resource type="Animation" id="Animation_d2wvv"]
+resource_name = "leftleg"
 
 [sub_resource type="Animation" id="Animation_smehm"]
 resource_name = "run"
@@ -173,6 +176,7 @@ resource_name = "shoot"
 _data = {
 &"RESET": SubResource("Animation_fjrip"),
 &"explode": SubResource("Animation_ur7pv"),
+&"leftleg": SubResource("Animation_d2wvv"),
 &"run": SubResource("Animation_smehm"),
 &"shoot": SubResource("Animation_y4r1p")
 }
@@ -218,7 +222,6 @@ centered = false
 
 [node name="rightleg" type="Sprite2D" parent="fliptool" unique_id=992955101]
 position = Vector2(-2, 37)
-rotation = -0.15707964
 texture = ExtResource("2_fjrip")
 centered = false
 offset = Vector2(0, 2)

@@ -12,7 +12,6 @@ func _physics_process(delta: float) -> void:
 	if !can_move:
 		return
 		
-	# Get the input direction and handle the movement/deceleration.
 	var direction := Input.get_axis("move_left", "move_right")
 	if direction:
 		velocity.x = direction * SPEED
@@ -25,7 +24,6 @@ func _physics_process(delta: float) -> void:
 		velocity.y = direction_y * SPEED
 	else:
 		velocity.y = move_toward(velocity.y, 0, SPEED)
-
 
 	move_and_slide()
 	

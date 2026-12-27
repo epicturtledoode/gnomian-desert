@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://csl6n3sicob65" path="res://scenes/player.tscn" id="1_yqjtg"]
 [ext_resource type="Texture2D" uid="uid://cm42geysw523s" path="res://assets/background2.png" id="2_lnu2h"]
 [ext_resource type="PackedScene" uid="uid://cfralgu7wtvhd" path="res://scenes/hotbar.tscn" id="4_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://b2d65j8hb8pc6" path="res://scenes/gnome.tscn" id="4_u5sy4"]
 [ext_resource type="PackedScene" uid="uid://dssk2nq6my8r" path="res://scenes/textbox.tscn" id="5_iywne"]
 [ext_resource type="Texture2D" uid="uid://bl3s7sqb86jq1" path="res://icon.svg" id="6_p57ef"]
 
@@ -63,6 +64,9 @@ motion_mode = 1
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=322449895]
 visible = false
+
+[node name="Gnome" parent="." unique_id=1478771606 instance=ExtResource("4_u5sy4")]
+scale = Vector2(0.99999994, 0.99999994)
 
 [node name="textbox" parent="." unique_id=1116628680 instance=ExtResource("5_iywne")]
 visible = false

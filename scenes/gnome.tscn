@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://dqu1aqiykpraq" path="res://scripts/gnome.gd" id="1_2fhd7"]
 [ext_resource type="Texture2D" uid="uid://74kn0uay7qea" path="res://assets/gnomespritesheet.png" id="1_vhpng"]
 [ext_resource type="Script" uid="uid://doewp2rchryqr" path="res://scripts/states/State_machine.gd" id="3_88agf"]
+[ext_resource type="Script" uid="uid://dilc6lftfqxci" path="res://scripts/states/GnomeChase.gd" id="4_7cssq"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cncj5"]
 atlas = ExtResource("1_vhpng")
@@ -153,15 +154,63 @@ animations = [{
 radius = 17.0
 height = 60.0
 
+[sub_resource type="Animation" id="Animation_88agf"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-0.17453292]
+}
+
+[sub_resource type="Animation" id="Animation_7cssq"]
+resource_name = "waddle"
+length = 0.39999999999999997
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.2, 0.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-0.17453292, 0.17453292, -0.17453292]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_mmcur"]
+_data = {
+&"RESET": SubResource("Animation_88agf"),
+&"waddle": SubResource("Animation_7cssq")
+}
+
 [node name="Gnome" type="CharacterBody2D" unique_id=1478771606]
+rotation = -0.17453292
 script = ExtResource("1_2fhd7")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1012721742]
 sprite_frames = SubResource("SpriteFrames_xduwj")
-animation = &"die"
+animation = &"run"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=366047852]
 shape = SubResource("CapsuleShape2D_xduwj")
 
-[node name="StateMachine" type="Node" parent="." unique_id=88633545]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=869082848]
+libraries/ = SubResource("AnimationLibrary_mmcur")
+
+[node name="StateMachine" type="Node" parent="." unique_id=88633545 node_paths=PackedStringArray("inital_state")]
 script = ExtResource("3_88agf")
+inital_state = NodePath("Chase")
+
+[node name="Chase" type="Node" parent="StateMachine" unique_id=687164457 node_paths=PackedStringArray("gnome")]
+script = ExtResource("4_7cssq")
+gnome = NodePath("../..")
+metadata/_custom_type_script = "uid://dilc6lftfqxci"

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dqu1aqiykpraq" path="res://scripts/gnome.gd" id="1_2fhd7"]
 [ext_resource type="Texture2D" uid="uid://74kn0uay7qea" path="res://assets/gnomespritesheet.png" id="1_vhpng"]
+[ext_resource type="Script" uid="uid://doewp2rchryqr" path="res://scripts/states/State_machine.gd" id="3_88agf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cncj5"]
 atlas = ExtResource("1_vhpng")
@@ -152,7 +153,7 @@ animations = [{
 radius = 17.0
 height = 60.0
 
-[node name="Gnome" type="AnimatableBody2D" unique_id=2069503598]
+[node name="Gnome" type="CharacterBody2D" unique_id=1478771606]
 script = ExtResource("1_2fhd7")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1012721742]
@@ -161,3 +162,6 @@ animation = &"die"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=366047852]
 shape = SubResource("CapsuleShape2D_xduwj")
+
+[node name="StateMachine" type="Node" parent="." unique_id=88633545]
+script = ExtResource("3_88agf")

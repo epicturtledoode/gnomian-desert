@@ -1,6 +1,9 @@
 extends CharacterBody2D
 class_name gnomeEnemy
 
+func _ready() -> void:
+	$AnimatedSprite2D.global_rotation = 0
+	
 func _process(delta: float) -> void:
 	move_and_slide()
 	

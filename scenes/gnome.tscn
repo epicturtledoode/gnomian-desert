@@ -4,6 +4,15 @@
 [ext_resource type="Texture2D" uid="uid://74kn0uay7qea" path="res://assets/gnomespritesheet.png" id="1_vhpng"]
 [ext_resource type="Script" uid="uid://doewp2rchryqr" path="res://scripts/states/State_machine.gd" id="3_88agf"]
 [ext_resource type="Script" uid="uid://dilc6lftfqxci" path="res://scripts/states/GnomeChase.gd" id="4_7cssq"]
+[ext_resource type="Script" uid="uid://bcuc6r2f5jo6h" path="res://scripts/states/GnomeAttack.gd" id="5_mmcur"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_egg0e"]
+atlas = ExtResource("1_vhpng")
+region = Rect2(0, 150, 75, 75)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gm438"]
+atlas = ExtResource("1_vhpng")
+region = Rect2(75, 150, 75, 75)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cncj5"]
 atlas = ExtResource("1_vhpng")
@@ -32,14 +41,6 @@ region = Rect2(225, 300, 75, 75)
 [sub_resource type="AtlasTexture" id="AtlasTexture_q4i7o"]
 atlas = ExtResource("1_vhpng")
 region = Rect2(300, 300, 75, 75)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_egg0e"]
-atlas = ExtResource("1_vhpng")
-region = Rect2(0, 150, 75, 75)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_gm438"]
-atlas = ExtResource("1_vhpng")
-region = Rect2(75, 150, 75, 75)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0ryjg"]
 atlas = ExtResource("1_vhpng")
@@ -73,6 +74,17 @@ region = Rect2(225, 75, 75, 75)
 animations = [{
 "frames": [{
 "duration": 1.0,
+"texture": SubResource("AtlasTexture_egg0e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gm438")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
 "texture": SubResource("AtlasTexture_cncj5")
 }, {
 "duration": 1.0,
@@ -101,17 +113,6 @@ animations = [{
 "loop": 0,
 "name": &"die",
 "speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_egg0e")
-}, {
-"duration": 1.0,
-"texture": SubResource("AtlasTexture_gm438")
-}],
-"loop": 0,
-"name": &"hit",
-"speed": 3.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -198,7 +199,8 @@ script = ExtResource("1_2fhd7")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1012721742]
 sprite_frames = SubResource("SpriteFrames_xduwj")
-animation = &"run"
+animation = &"idle"
+autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=366047852]
 shape = SubResource("CapsuleShape2D_xduwj")
@@ -214,3 +216,7 @@ inital_state = NodePath("Chase")
 script = ExtResource("4_7cssq")
 gnome = NodePath("../..")
 metadata/_custom_type_script = "uid://dilc6lftfqxci"
+
+[node name="Attack" type="Node" parent="StateMachine" unique_id=845614852]
+script = ExtResource("5_mmcur")
+metadata/_custom_type_script = "uid://bcuc6r2f5jo6h"

@@ -7,9 +7,6 @@ var player: CharacterBody2D
 
 func Enter():
 	player = get_tree().get_first_node_in_group("Player")
-
-func Update(delta: float) -> void:
-	pass
 	
 func PhysicsUpdate(delta: float) -> void:
 	var direction = player.global_position - gnome.global_position
@@ -18,4 +15,4 @@ func PhysicsUpdate(delta: float) -> void:
 		gnome.velocity = direction.normalized() * move_speed
 	else:
 		gnome.velocity = Vector2()
-		Transitioned.emit(self,"attack")
+		Transitioned.emit(self,"Attack")
